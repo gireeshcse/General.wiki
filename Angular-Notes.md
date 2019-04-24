@@ -48,9 +48,22 @@ FormGroup is a fixed-size collection of controls, a record
 
 In View/Template file
 
-<div [formGroup]="formGroupName"> <!-- form group name is assigned to this. -->
-<input formControlName="title" placeholder="Title"> <!-- //form control name is assigned  -->
-</div>
+    <div [formGroup]="formGroupName"> <!-- form group name is assigned to this. -->
+    <input formControlName="title" placeholder="Title"> <!-- //form control name is assigned  -->
+    </div>
+
+### Component lifecycle hooks
+
+OnInit interface has a hook method named ngOnInit() that Angular calls shortly after creating the component.Called only once.
+
+**ngOnChanges()**
+
+Respond when Angular (re)sets data-bound input properties. The method receives a SimpleChanges object of current and previous property values.
+Called before ngOnInit() and whenever one or more data-bound input properties change.
+
+**ngOnDestroy()**
+
+Cleanup just before Angular destroys the directive/component. Unsubscribe Observables and detach event handlers to avoid memory leaks. Called just before Angular destroys the directive/component.
 
 **Credits**
 
